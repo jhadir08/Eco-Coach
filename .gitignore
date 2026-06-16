@@ -12,13 +12,33 @@ dist/
 build/
 .env
 .env.*
+!.env.example
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
 
 # Python
 __pycache__/
 *.py[cod]
 .venv/
 venv/
+*.egg-info/
 
 # Logs
 *.log
 
+# Datos y modelos pesados
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/knowledge_base/*
+!data/knowledge_base/.gitkeep
+models/*
+!models/.gitkeep
+
+# Bases locales
+*.sqlite
+*.db
+postgres_data/
+chroma_data/

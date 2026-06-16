@@ -1,0 +1,1 @@
+"""EcoLens domain package."""
